@@ -53,6 +53,7 @@ I'm currently open to **internships and full-time roles** in AI/ML Engineering, 
 ## Projects
 
 ### [KnowCamp](https://github.com/ykr1008/KnowCamp)
+🚀 **Live Demo:** [https://cheerful-harmony-production.up.railway.app](https://cheerful-harmony-production.up.railway.app)
 A full-stack AI-powered Learning Management System built with **React** and **FastAPI**. Supports secure multi-tenant classrooms, ChromaDB-backed vector search, and a **Llama 3 RAG assistant** with strict document-grounding — meaning it answers only from what students actually upload.
 
 `React` `FastAPI` `ChromaDB` `Llama 3` `RAG` `Multi-tenant`
